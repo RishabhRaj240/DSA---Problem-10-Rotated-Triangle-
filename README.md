@@ -53,7 +53,7 @@ Output:
 
 ## 📸 Screenshot
 
-<img width="1202" height="790" alt="Screenshot 2026-06-25 083843" src="https://github.com/user-attachments/assets/4cd5ab6a-da68-4b69-90d9-feddccf10e59" />
+<img width="1210" height="777" alt="Screenshot 2026-06-25 084042" src="https://github.com/user-attachments/assets/2c986728-d009-4102-960f-d6f617c4a00b" />
 
 Example folder structure:
 
