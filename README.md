@@ -53,7 +53,7 @@ Output:
 
 ## 📸 Screenshot
 
-<img width="1210" height="777" alt="Screenshot 2026-06-25 084042" src="https://github.com/user-attachments/assets/2c986728-d009-4102-960f-d6f617c4a00b" />
+<img width="1210" height="785" alt="Screenshot 2026-06-29 131253" src="https://github.com/user-attachments/assets/604f9c31-37c3-4499-b2ca-b01c14700714" />
 
 Example folder structure:
 
@@ -72,20 +72,14 @@ project-folder/
 
 ```cpp
 void nStarTriangle(int n) {
-
-    for (int i = 0; i <= n; i++) {
-        for (int j = 0; j < i; j++) {
-            cout << "*";
-        }
-        cout << endl;
-    }
-
-    for (int i = n - 1; i >= 1; i--) {
-        for (int j = 1; j <= i; j++) {
-            cout << "*";
-        }
-        cout << endl;
-    }
+    for(int i = 1; i <= 2*n-1; i++) {
+		int stars = i;
+		if(i > n) stars = 2*n-i;
+		for(int j = 1; j <= stars; j++) {
+			cout << "*";
+		}
+		cout << endl;
+	}
 }
 ```
 
